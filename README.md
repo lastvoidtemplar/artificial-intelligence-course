@@ -18,4 +18,5 @@ Materials, exercises and examples for FMI Artificial Intelligence Course
 | 08 | Naive Bayes                       |   [PDF](official-materials/naive-bayes.pdf)    |      [Notebook](notes/naive-bayes/naive-bayes.ipynb)      |
 | 09 | Decision Tree                     |  [PDF](official-materials/decision-trees.pdf)  |   [Notebook](notes/decision-trees/decision-trees.ipynb)   |
 | 10 | Clustering                        |      [PDF](official-materials/kmeans.pdf)      |           [Notebook](notes/kmeans/kmeans.ipynb)           |
-| 11 | Neural Networks                   |                                                |                                                           |
+| 11 | Neural Networks                   | [PDF](official-materials/neural-networks.pdf)  |        [Notebook](notes/neural-networks/neural-networks.ipynb)        |
+| 12 | Deep Neural Networks              |[PDF](official-materials/deep-neural-networks.pdf)|                             -                             |
